@@ -9,6 +9,10 @@ GitHub Pages：**https://linlei0102.github.io/Squareixion-zh/**
 
 残局存档（全解锁，直接看后期内容）：**https://linlei0102.github.io/Squareixion-zh/save/import.html**
 
+| 主领域 | 坍缩领域 |
+|---|---|
+| ![主领域](docs/img/02-主领域-中文.png) | ![坍缩领域](docs/img/03-坍缩领域-中文.png) |
+
 ## 简体中文汉化 / Simplified Chinese Localization
 
 本仓库是 [Squareixion](https://github.com/troxi54/Squareixion)（The Cubixion 的网页复刻版）的简体中文汉化版。
