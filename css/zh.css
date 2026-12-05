@@ -1,0 +1,3 @@
+/* 简体中文排版微调（仅影响中文字形排布，不改动任何逻辑） */
+#changelog-title { line-height: 1.05; }
+#changelog-info { top: 13.5%; line-height: 1.3; }

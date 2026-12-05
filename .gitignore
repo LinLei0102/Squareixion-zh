@@ -1,0 +1,15 @@
+# 依赖与构建产物
+node_modules/
+package.json
+package-lock.json
+
+# 开发脚本与临时产物（不属于游戏本体）
+*.mjs
+tools/
+ab/
+upstream/
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
+desktop.ini
