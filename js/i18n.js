@@ -275,6 +275,7 @@ const I18N = (function () {
         translateDocument(document.body);
         if (typeof updates !== 'undefined' && updates.updateAll) updates.updateAll();
         syncButton();
+        syncTitle();
     }
 
     function toggle() {
@@ -283,6 +284,10 @@ const I18N = (function () {
 
     function label() {
         return lang === 'zh' ? '语言：中文' : 'Language: English';
+    }
+
+    function syncTitle() {
+        document.title = (lang === 'zh') ? '方块大作战' : 'Squareixion';
     }
 
     function syncButton() {
@@ -298,6 +303,7 @@ const I18N = (function () {
         }
         translateDocument(document.body);
         syncButton();
+        syncTitle();
     }
 
     return {

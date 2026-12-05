@@ -1,4 +1,4 @@
-Squareixion.
+Squareixion. 简体中文名：**方块大作战**
 Made by Troxi. Original game: https://www.roblox.com/games/12991163528/The-Cub1xion-v0-2-4#!/game-instances
 
 ---
@@ -32,7 +32,7 @@ GitHub Pages：**https://linlei0102.github.io/Squareixion-zh/**
 
 无需安装、无需构建，双击 `index.html` 即可（也可以扔进任意静态服务器）。
 
-1. 打开 `index.html`，点「有声」或「无声」开始。
+1. 打开 `index.html`，点「有声」或「无声」开始（中文模式下游戏名显示为「**方块大作战**」，标签页标题同步；切回英文会变回 Squareixion）。
 2. 默认就是简体中文。
 3. 左下角齿轮 → 设置面板顶部 **`语言：中文`** 按钮，一键切回英文原文对照（标签变为 `Language: English`）；再点一次回到中文。
    语言选择存在浏览器 `localStorage`（键 `sq_lang`），不影响游戏存档。

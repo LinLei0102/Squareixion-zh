@@ -356,11 +356,12 @@ const I18N_RULES = [
   [/^(.*?): (on|off)$/, m => (I18N.seg(m[1]) + "：" + (m[2] === "on" ? "开启" : "关闭"))],
   [/^(.*?):\s*(yes|no)$/, m => (I18N.seg(m[1]) + "：" + (m[2] === "yes" ? "是" : "否"))],
 ];
-const I18N_SKIP = ["CONFIRM", "Discord", "Squareixion", "Squareixion save", "ON", "OFF", "yes", "no", "hi", "Language: 中文"];
+const I18N_SKIP = ["CONFIRM", "Discord", "Squareixion save", "ON", "OFF", "yes", "no", "hi", "Language: 中文"];
 
 /* 静态页面（开场 / 更新日志 / 设置）第二批 */
 Object.assign(I18N_ZH, {
     "light": "光",
+    "Squareixion": "方块大作战",
     "Stage": "阶段",
     "Cost": "花费",
     "Currently": "当前",
